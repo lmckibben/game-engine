@@ -1,0 +1,12 @@
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\bin\Debug\net8.0\Engine.ECS.deps.json
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\bin\Debug\net8.0\Engine.ECS.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\bin\Debug\net8.0\Engine.ECS.pdb
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\Engine.ECS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\Engine.ECS.AssemblyInfoInputs.cache
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\Engine.ECS.AssemblyInfo.cs
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\Engine.ECS.csproj.CoreCompileInputs.cache
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\Engine.ECS.sourcelink.json
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\Engine.ECS.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\refint\Engine.ECS.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\Engine.ECS.pdb
+C:\Users\Puggy\Documents\GameEngine\Engine.ECS\obj\Debug\net8.0\ref\Engine.ECS.dll
