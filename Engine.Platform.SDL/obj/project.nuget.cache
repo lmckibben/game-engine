@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "oV8ic8GWTRg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Puggy\\Documents\\GameEngine\\Engine.Platform.SDL\\Engine.Platform.SDL.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Puggy\\.nuget\\packages\\sdl2-cs\\2.0.0\\sdl2-cs.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

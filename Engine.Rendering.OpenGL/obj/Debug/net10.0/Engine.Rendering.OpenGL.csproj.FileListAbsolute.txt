@@ -1,0 +1,15 @@
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\bin\Debug\net10.0\Engine.Rendering.OpenGL.deps.json
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\bin\Debug\net10.0\Engine.Rendering.OpenGL.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\bin\Debug\net10.0\Engine.Rendering.OpenGL.pdb
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\bin\Debug\net10.0\Engine.Core.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\bin\Debug\net10.0\Engine.Core.pdb
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\Engine.Rendering.OpenGL.csproj.AssemblyReference.cache
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\Engine.Rendering.OpenGL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\Engine.Rendering.OpenGL.AssemblyInfoInputs.cache
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\Engine.Rendering.OpenGL.AssemblyInfo.cs
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\Engine.Rendering.OpenGL.csproj.CoreCompileInputs.cache
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\Engine.R.078302D8.Up2Date
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\Engine.Rendering.OpenGL.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\refint\Engine.Rendering.OpenGL.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\Engine.Rendering.OpenGL.pdb
+C:\Users\Puggy\Documents\GameEngine\Engine.Rendering.OpenGL\obj\Debug\net10.0\ref\Engine.Rendering.OpenGL.dll

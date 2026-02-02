@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Engine.Core/Engine.Core.csproj" />
+  <Project Path="Engine.ECS/Engine.ECS.csproj" />
+  <Project Path="Engine.Platform.SDL/Engine.Platform.SDL.csproj" />
+  <Project Path="Engine.Rendering.OpenGL/Engine.Rendering.OpenGL.csproj" />
+  <Project Path="SampleGame/SampleGame.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\bin\Debug\net10.0\Engine.Platform.SDL.deps.json
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\bin\Debug\net10.0\Engine.Platform.SDL.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\bin\Debug\net10.0\Engine.Platform.SDL.pdb
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\bin\Debug\net10.0\Engine.Core.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\bin\Debug\net10.0\Engine.Core.pdb
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\Engine.Platform.SDL.csproj.AssemblyReference.cache
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\Engine.Platform.SDL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\Engine.Platform.SDL.AssemblyInfoInputs.cache
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\Engine.Platform.SDL.AssemblyInfo.cs
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\Engine.Platform.SDL.csproj.CoreCompileInputs.cache
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\Engine.P.A7C13AB8.Up2Date
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\Engine.Platform.SDL.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\refint\Engine.Platform.SDL.dll
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\Engine.Platform.SDL.pdb
+C:\Users\Puggy\Documents\GameEngine\Engine.Platform.SDL\obj\Debug\net10.0\ref\Engine.Platform.SDL.dll
